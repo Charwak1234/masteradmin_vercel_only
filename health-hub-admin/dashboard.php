@@ -46,6 +46,8 @@
         <link rel="stylesheet" href="css/hospital-language.css">
         <link rel="stylesheet" href="css/instructions.css">
         <link rel="stylesheet" href="css/advice.css">
+        <link rel="stylesheet" href="css/instructions.css">
+        <link rel="stylesheet" href="css/advice.css">
 
 </head>
 
@@ -159,7 +161,7 @@
                             <i class="fa-solid fa-heart-pulse"></i>
 
 
-                            Types of Medical & Health Systems
+                            Distinct Medical System
 
                         </button>
 
@@ -345,6 +347,10 @@
 <script src="js/medical-firm-type.js"></script>
 
 <script src="js/hospital-language.js"></script>
+
+<script src="js/instructions.js"></script>
+
+<script src="js/advice.js"></script>
 
 <script src="js/instructions.js"></script>
 

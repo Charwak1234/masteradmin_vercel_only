@@ -4,7 +4,8 @@
 
         <h2>
 
-            Types of Medical & Health Systems
+            <!-- Types of Medical & Health Systems -->
+             Distinct Medical System
 
         </h2>
 
