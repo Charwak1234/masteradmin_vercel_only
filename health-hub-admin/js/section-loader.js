@@ -120,6 +120,29 @@ else if(section==="advice"){
     }
 
 }
+else if(section==="departments"){
+
+
+if(typeof initializeDepartments==="function"){
+
+
+initializeDepartments();
+
+
+}
+
+
+}
+else if(section==="hospital-photos"){
+
+    if(typeof initializeHospitalPhotos==="function"){
+
+        initializeHospitalPhotos();
+
+    }
+
+}
+
 
 })
 

@@ -1,13 +1,8 @@
 <div class="section-card">
 
-
-    <!-- HEADER -->
-
     <div class="section-header">
 
         <h2>
-
-            <i class="fa-solid fa-circle-info"></i>
 
             Hospital Instructions
 
@@ -15,331 +10,303 @@
 
         <p>
 
-            Add instructions that will be displayed to patients
-            in the user module.
-
-            Please provide information in all available languages.
+            Create hospital instructions in multiple languages.
+            These instructions will be displayed directly in the User Module.
 
         </p>
 
     </div>
 
+    <form id="instructionForm">
 
+        <!-- =======================================================
+                        ENGLISH
+        ======================================================== -->
 
-    <!-- INFO BOX -->
+        <div class="instruction-language-card">
 
-    <div class="instruction-info">
+            <div class="language-header">
 
-        <i class="fa-solid fa-language"></i>
+                <div>
 
-        <div>
+                    <h3>
+                        🇬🇧 English
+                    </h3>
 
-            <h4>
-                Multi Language Instructions
-            </h4>
+                    <p>
+                        Add hospital instructions in English.
+                    </p>
 
-            <p>
+                </div>
 
-                Enter the same instruction in English,
-                Hindi and your regional language.
+                <button
+                    type="button"
+                    class="secondary-btn add-heading"
+                    onclick="addInstructionSection('instructionEnglish','en')">
 
-                These details will directly appear
-                in the patient application.
+                    <i class="fa-solid fa-plus"></i>
 
-            </p>
+                    Add Heading
+
+                </button>
+
+            </div>
+
+            <div
+                id="instructionEnglish"
+                class="instruction-editor"
+                contenteditable="true"
+                spellcheck="true">
+
+                <h3>Cardiology Instructions</h3>
+
+                <ul>
+                    <li>Patients should reach 15 minutes before appointment.</li>
+                    <li>Carry previous reports.</li>
+                </ul>
+
+                <h3>Parking Instructions</h3>
+
+                <ul>
+                    <li>Free parking available.</li>
+                    <li>Parking is in front of the building.</li>
+                </ul>
+
+            </div>
+
+            <input
+                type="hidden"
+                id="instructionEnglishData"
+                name="instruction_english">
 
         </div>
 
-    </div>
+        <!-- =======================================================
+                        HINDI
+        ======================================================== -->
 
+        <div class="instruction-language-card">
 
+            <div class="language-header">
 
-<form id="instructionForm">
+                <div>
 
+                    <h3>
 
-<!-- ================= ENGLISH ================= -->
+                        🇮🇳 हिन्दी
 
-<div class="language-card">
+                    </h3>
 
+                    <p>
 
-    <div class="language-header english">
+                        अस्पताल के निर्देश हिन्दी में लिखें।
 
-        <i class="fa-solid fa-earth-americas"></i>
+                    </p>
 
-        English
+                </div>
 
-    </div>
+                <button
+                    type="button"
+                    class="secondary-btn add-heading"
+                    onclick="addInstructionSection('instructionHindi','hi')">
 
+                    <i class="fa-solid fa-plus"></i>
 
-    <div class="input-group">
+                    शीर्षक जोड़ें
 
+                </button>
 
-        <label>
-            Instruction Title (English)
-        </label>
+            </div>
 
+            <div
+                id="instructionHindi"
+                class="instruction-editor"
+                contenteditable="true">
 
-        <input
+                <h3>हृदय रोग विभाग</h3>
 
-        type="text"
+                <ul>
 
-        id="englishTitle"
+                    <li>मरीज समय से पहले आएँ।</li>
 
-        name="english_title"
+                    <li>पुरानी रिपोर्ट साथ लाएँ।</li>
 
-        placeholder="Enter instruction title">
+                </ul>
 
+                <h3>पार्किंग निर्देश</h3>
 
-    </div>
+                <ul>
 
+                    <li>निःशुल्क पार्किंग उपलब्ध है।</li>
 
+                </ul>
 
-    <div class="input-group">
+            </div>
 
+            <input
+                type="hidden"
+                id="instructionHindiData"
+                name="instruction_hindi">
 
-        <label>
-            Instructions (English)
-        </label>
+        </div>
 
+        <!-- =======================================================
+                        REGIONAL
+        ======================================================== -->
 
-        <textarea
+        <div class="instruction-language-card">
 
-        id="englishDescription"
+            <div class="language-header">
 
-        name="english_description"
+                <div>
 
-        rows="8"
+                    
 
-        placeholder="Write instructions here..."></textarea>
+                    <h3>
 
+                        🌐 Regional Language
+                        (मराठी / ಕನ್ನಡ / বাংলা)
 
-        <span class="counter"
-        id="englishCount">
+                    </h3>
 
-        0 / 1000
+                    
 
-        </span>
+                        <p>
 
+                            Write hospital instructions in
+                            Marathi (मराठी) /
+                            Kannada (ಕನ್ನಡ) /
+                            Bengali (বাংলা).
 
-    </div>
+                        </p>
 
+                </div>
+
+                <button
+                    type="button"
+                    class="secondary-btn add-heading"
+                    onclick="addInstructionSection('instructionRegional','mr')">
+
+                    <i class="fa-solid fa-plus"></i>
+
+                    शीर्षक जोडा / ಶೀರ್ಷಿಕೆ ಸೇರಿಸಿ / শিরোনাম যোগ করুন
+
+                </button>
+
+            </div>
+
+            <div
+                id="instructionRegional"
+                class="instruction-editor"
+                contenteditable="true">
+
+                    <h3>
+
+                        हृदयरोग विभाग /
+                        ಹೃದಯ ವಿಭಾಗ /
+                        হৃদরোগ বিভাগ
+
+                    </h3>
+
+                    <ul>
+
+                        <li>
+
+                            रुग्णांनी वेळेआधी यावे /
+                            ರೋಗಿಗಳು ಸಮಯಕ್ಕಿಂತ ಮುಂಚಿತವಾಗಿ ಬರಬೇಕು /
+                            রোগীরা নির্ধারিত সময়ের ১৫ মিনিট আগে আসুন।
+
+                        </li>
+
+                        <li>
+
+                                जुने रिपोर्ट सोबत आणा /
+                                ಹಳೆಯ ವರದಿಗಳನ್ನು ತರಿರಿ /
+                                পুরোনো রিপোর্ট সঙ্গে আনুন।
+
+                        </li>
+
+                    </ul>
+
+                    <h3>
+
+                            पार्किंग सूचना /
+                            ಪಾರ್ಕಿಂಗ್ ಸೂಚನೆ /
+                            পার্কিং নির্দেশনা
+
+                    </h3>
+
+                    <ul>
+
+                            <li>
+
+                            मोफत पार्किंग उपलब्ध आहे /
+                            ಉಚಿತ ಪಾರ್ಕಿಂಗ್ ಲಭ್ಯವಿದೆ /
+                            বিনামূল্যে পার্কিং উপলব্ধ।
+
+                            </li>
+
+                    </ul>
+
+            </div>
+
+            <input
+                type="hidden"
+                id="instructionRegionalData"
+                name="instruction_regional">
+
+        </div>
+
+        <!-- =======================================================
+                        BUTTONS
+        ======================================================== -->
+
+        <div class="button-row">
+
+            <button
+                type="button"
+                class="secondary-btn instruction-reset">
+
+                Reset
+
+            </button>
+
+            <button
+                type="button"
+                class="primary-btn save-instructions">
+
+                <i class="fa-solid fa-floppy-disk"></i>
+
+                Save Instructions
+
+            </button>
+
+        </div>
+
+    </form>
 
 </div>
 
+<!-- ============================================================
+BACKEND NOTES
 
+Store HTML exactly as received.
 
+Database Example
 
-<!-- ================= HINDI ================= -->
+instruction_english
+instruction_hindi
+instruction_regional
 
+While displaying in User Module simply render
 
-<div class="language-card">
+echo $instruction_english;
 
+echo $instruction_hindi;
 
-<div class="language-header hindi">
+echo $instruction_regional;
 
+Do NOT strip HTML because headings and bullet lists
+must remain formatted.
 
-<i class="fa-solid fa-language"></i>
-
-
-हिन्दी
-
-
-</div>
-
-
-
-<div class="input-group">
-
-
-<label>
-
-निर्देश शीर्षक (हिन्दी)
-
-</label>
-
-
-<input
-
-type="text"
-
-id="hindiTitle"
-
-name="hindi_title"
-
-placeholder="निर्देश का शीर्षक लिखें">
-
-
-</div>
-
-
-
-
-<div class="input-group">
-
-
-<label>
-
-निर्देश (हिन्दी)
-
-</label>
-
-
-<textarea
-
-id="hindiDescription"
-
-name="hindi_description"
-
-rows="8"
-
-placeholder="निर्देश लिखें..."></textarea>
-
-
-<span class="counter"
-
-id="hindiCount">
-
-0 / 1000
-
-</span>
-
-
-</div>
-
-
-
-</div>
-
-
-
-
-
-<!-- ================= REGIONAL ================= -->
-
-
-<div class="language-card">
-
-
-<div class="language-header regional">
-
-
-<i class="fa-solid fa-globe"></i>
-
-
-Regional Language
-
-
-</div>
-
-
-
-<div class="input-group">
-
-
-<label>
-
-Instruction Title (Native Language)
-
-</label>
-
-
-<input
-
-type="text"
-
-id="regionalTitle"
-
-name="regional_title"
-
-placeholder="Enter regional language title">
-
-
-</div>
-
-
-
-
-<div class="input-group">
-
-
-<label>
-
-Instructions (Native Language)
-
-</label>
-
-
-<textarea
-
-id="regionalDescription"
-
-name="regional_description"
-
-rows="8"
-
-placeholder="Write regional instructions..."></textarea>
-
-
-<span class="counter"
-
-id="regionalCount">
-
-0 / 1000
-
-</span>
-
-
-
-</div>
-
-
-</div>
-
-
-
-
-
-<!-- BUTTONS -->
-
-
-<div class="button-row">
-
-
-<button
-
-type="reset"
-
-class="secondary-btn">
-
-
-Reset
-
-
-</button>
-
-
-
-<button
-
-type="submit"
-
-class="primary-btn">
-
-
-<i class="fa-solid fa-save"></i>
-
-
-Save Instructions
-
-
-</button>
-
-
-</div>
-
-
-
-</form>
-
-
-</div>
+============================================================= -->

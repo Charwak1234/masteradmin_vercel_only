@@ -60,6 +60,52 @@ function initializeRegistration(){
         submitRegistration
 
     );
+    initializeFirmLogoPreview()
+
+}
+/* ==========================================================
+            LOGO PREVIEW
+========================================================== */
+
+function initializeFirmLogoPreview(){
+
+    const input = document.querySelector(
+
+        'input[name="firm_logo"]'
+
+    );
+
+    const preview = document.getElementById(
+
+        "firmLogoPreview"
+
+    );
+
+    if(!input || !preview){
+
+        return;
+
+    }
+
+    input.addEventListener("change",function(){
+
+        const file = this.files[0];
+
+        if(!file){
+
+            preview.src = "";
+
+            preview.style.display = "none";
+
+            return;
+
+        }
+
+        preview.src = URL.createObjectURL(file);
+
+        preview.style.display = "block";
+
+    });
 
 }
 

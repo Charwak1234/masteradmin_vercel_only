@@ -42,56 +42,65 @@ let insuranceCompanies = [
 
     {
         id:1,
-        name:"Star Health Insurance"
+        name:"Star Health Insurance",
+        website:"https://www.starhealth.in"
     },
 
     {
         id:2,
-        name:"Niva Bupa"
+        name:"Niva Bupa",
+        website:"https://www.nivabupa.com"
     },
 
     {
         id:3,
-        name:"Care Health Insurance"
+        name:"Care Health Insurance",
+        website:"https://www.careinsurance.com"
     },
 
     {
         id:4,
-        name:"ICICI Lombard"
+        name:"ICICI Lombard",
+        website:"https://www.icicilombard.com"
     },
 
     {
         id:5,
-        name:"HDFC ERGO"
+        name:"HDFC ERGO",
+        website:"https://www.hdfcergo.com"
     },
 
     {
         id:6,
-        name:"Aditya Birla Health"
+        name:"Aditya Birla Health",
+        website:"https://www.adityabirlacapital.com/healthinsurance"
     },
 
     {
         id:7,
-        name:"Bajaj Allianz"
+        name:"Bajaj Allianz",
+        website:"https://www.bajajallianz.com"
     },
 
     {
         id:8,
-        name:"Reliance Health"
+        name:"Reliance Health",
+        website:"https://www.reliancegeneral.co.in"
     },
 
     {
         id:9,
-        name:"Future Generali"
+        name:"Future Generali",
+        website:"https://general.futuregenerali.in"
     },
 
     {
         id:10,
-        name:"New India Assurance"
+        name:"New India Assurance",
+        website:"https://www.newindia.co.in"
     }
 
 ];
-
 
 /* ==========================================================
             BACKEND SELECTED INSURANCE
@@ -117,22 +126,33 @@ Frontend should automatically check
 
 let selectedInsurance = [];
 
+let insuranceSelectionPage = null;
+
+let insuranceDirectoryPage = null;
+
 
 /* ==========================================================
                     INITIALIZE
 ========================================================== */
 
 function initializeInsurance(){
+insuranceSelectionPage =
+document.getElementById("insuranceSelectionPage");
+
+insuranceDirectoryPage =
+document.getElementById("insuranceDirectory");
+
+
 
     createInsuranceCards(
-
         insuranceCompanies
-
     );
 
     searchInsurance();
 
     insuranceButtons();
+
+    initializeInsuranceDirectory();
 
 }
 
@@ -498,3 +518,138 @@ function insuranceButtons(){
     );
 
 }
+/* ==========================================================
+        INSURANCE DIRECTORY
+========================================================== */
+
+function initializeInsuranceDirectory(){
+
+    const openButton =
+    document.getElementById(
+        "viewInsuranceCompanies"
+    );
+
+    const backButton =
+    document.getElementById(
+        "backToInsurance"
+    );
+
+    if(openButton){
+
+        openButton.addEventListener(
+            "click",
+            openInsuranceDirectory
+        );
+
+    }
+
+    if(backButton){
+
+        backButton.addEventListener(
+            "click",
+            closeInsuranceDirectory
+        );
+
+    }
+
+}
+function openInsuranceDirectory(){
+
+    insuranceSelectionPage.style.display =
+    "none";
+
+    insuranceDirectoryPage.style.display =
+    "block";
+
+    createInsuranceCompanyTable();
+
+}
+function closeInsuranceDirectory(){
+
+    insuranceDirectoryPage.style.display =
+    "none";
+
+    insuranceSelectionPage.style.display =
+    "block";
+
+}
+function createInsuranceCompanyTable(){
+
+    const tbody =
+    document.getElementById(
+        "insuranceCompanyTableBody"
+    );
+
+    tbody.innerHTML = "";
+
+    insuranceCompanies.forEach((company,index)=>{
+
+        tbody.innerHTML += `
+
+        <tr>
+
+            <td>
+
+                ${index+1}
+
+            </td>
+
+            <td>
+
+                ${company.name}
+
+            </td>
+
+            <td>
+
+                <button
+                    class="primary-btn visit-insurance-btn"
+                    data-link="${company.website || '#'}">
+
+                    Visit Website
+
+                </button>
+
+            </td>
+
+        </tr>
+
+        `;
+
+    });
+
+}
+/* ==========================================================
+        VISIT WEBSITE
+========================================================== */
+
+document.addEventListener(
+    "click",
+    function(event){
+
+        const button =
+        event.target.closest(
+            ".visit-insurance-btn"
+        );
+
+        if(!button){
+            return;
+        }
+
+        const website =
+        button.dataset.link;
+
+        if(
+            website &&
+            website !== "#"
+        ){
+
+            window.open(
+                website,
+                "_blank"
+            );
+
+        }
+
+    }
+);

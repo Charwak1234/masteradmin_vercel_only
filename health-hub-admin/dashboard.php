@@ -48,6 +48,8 @@
         <link rel="stylesheet" href="css/advice.css">
         <link rel="stylesheet" href="css/instructions.css">
         <link rel="stylesheet" href="css/advice.css">
+        <link rel="stylesheet" href="css/departments.css">
+        <link rel="stylesheet" href="css/hospital-photos.css">
 
 </head>
 
@@ -247,6 +249,15 @@
                             Advice
 
                         </button>
+                        <button
+                            class="module-btn submenu-btn"
+                            data-section="hospital-photos">
+
+                            <i class="fa-solid fa-images"></i>
+
+                            Hospital Photos
+
+                        </button>
 
                     </div>
 
@@ -354,7 +365,9 @@
 
 <script src="js/instructions.js"></script>
 
-<script src="js/advice.js"></script>
+<script src="js/departments.js"></script>
+
+<script src="js/hospital-photos.js"></script>
 
 </body>
 

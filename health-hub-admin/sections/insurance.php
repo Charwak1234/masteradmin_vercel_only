@@ -1,4 +1,6 @@
-<div class="section-card">
+<div
+    class="section-card"
+    id="insuranceSelectionPage">
 
     <div class="section-header">
 
@@ -13,6 +15,20 @@
             Select the health insurance companies accepted by your medical firm.
 
         </p>
+
+    </div>
+    <div class="insurance-top-actions">
+
+            <button
+                type="button"
+                id="viewInsuranceCompanies"
+                class="secondary-btn">
+
+            <i class="fa-solid fa-building"></i>
+
+            View Insurance Companies
+
+        </button>
 
     </div>
 
@@ -80,6 +96,98 @@
             Save & Continue
 
         </button>
+
+    </div>
+
+</div>
+<!-- ==========================================================
+        INSURANCE COMPANY DIRECTORY
+========================================================== -->
+
+<div
+    class="section-card"
+    id="insuranceDirectory"
+    style="display:none;">
+
+    <div class="section-header">
+
+        <h2>
+
+            Insurance Company Directory
+
+        </h2>
+
+        <p>
+
+            View all insurance companies registered by Project Admin.
+
+            Click the Website button to visit the official website.
+
+        </p>
+
+    </div>
+
+    <!-- ==========================================
+                BACK BUTTON
+    =========================================== -->
+
+    <div class="insurance-back-row">
+
+        <button
+            type="button"
+            id="backToInsurance"
+            class="secondary-btn">
+
+            <i class="fa-solid fa-arrow-left"></i>
+
+            Back
+
+        </button>
+
+    </div>
+
+    <!-- ==========================================
+                TABLE
+    =========================================== -->
+
+    <div class="table-responsive">
+
+        <table class="insurance-company-table">
+
+            <thead>
+
+                <tr>
+
+                    <th>
+
+                        Sr. No.
+
+                    </th>
+
+                    <th>
+
+                        Company Name
+
+                    </th>
+
+                    <th>
+
+                        Website
+
+                    </th>
+
+                </tr>
+
+            </thead>
+
+            <tbody
+                id="insuranceCompanyTableBody">
+
+                <!-- Backend Data -->
+
+            </tbody>
+
+        </table>
 
     </div>
 

@@ -115,18 +115,71 @@
                     placeholder="e.g. ABC Hospital">
 
             </div>
-
             <div class="input-group">
 
                 <label>
-                    Registration Number <span class="required">*</span>
+                    Managed By (If Any)
                 </label>
 
                 <input
                     type="text"
-                    name="registration_number"
-                    placeholder="Registration Number"
-                    required>
+                    name="managed_by"
+                    placeholder="e.g. Apollo Hospitals Group">
+
+            </div>
+
+            <div class="input-group">
+
+                <label>
+                    Website Link (If Any)
+                </label>
+
+                <input
+                    type="url"
+                    name="website_link"
+                    placeholder="https://www.example.com">
+
+            </div>
+
+            <div class="input-group">
+
+    <label>
+        Registration Number <span class="required">*</span>
+    </label>
+
+    <input
+        type="text"
+        name="registration_number"
+        placeholder="Registration Number"
+        required>
+
+</div>
+
+            <div class="input-group">
+
+                <label>
+                    Medical Firm Logo (If Any)
+                </label>
+
+                <input
+                    type="file"
+                    id="firmLogo"
+                    name="firm_logo"
+                    accept=".jpg,.jpeg,.png,.webp">
+
+                <!-- <img
+                    id="firmLogoPreview"
+                    style="
+                        display:none;
+                        margin-top:10px;
+                        width:120px;
+                        height:120px;
+                        object-fit:contain;
+                        border:1px solid #d1d5db;
+                        border-radius:10px;
+                        background:#fff;
+                        padding:8px;
+                    "> -->
 
             </div>
 
@@ -412,6 +465,239 @@
             </div>
 
         </div>
+        <div class="form-block">
+
+    <h3>
+
+        <i class="fa-solid fa-clock-rotate-left"></i>
+
+        Previous Medical Firm Address (If Any)
+
+    </h3>
+
+    <p>
+
+        Fill this section only if your medical firm has been shifted from a previous location.
+
+    </p>
+
+    
+
+                <div class="form-grid">
+
+                        <div class="input-group">
+
+                            <label>
+
+                                State 
+
+                            </label>
+                            
+
+                            <select name="old_state" >
+
+                                <option>
+
+                                    Select State
+
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                        <div class="input-group" >
+
+                            <label>
+
+                                District 
+
+                            </label>
+                            
+
+                            <select name="old_district">
+
+                                <option>
+
+                                    Select District
+
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                        <div class="input-group" >
+
+                            <label>
+
+                                Taluka 
+
+                            </label>
+                            
+
+                            <select name="old_taluka">
+
+                                <option>
+
+                                    Select Taluka
+
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                        <div class="input-group" >
+
+                            <label>
+
+                                Village / City 
+
+                            </label>
+                            
+
+                            <select name="old_village">
+
+                                <option>
+
+                                    Select Village
+
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                        <div class="input-group">
+
+                            <label>
+
+                                Pin Code 
+
+                            </label>
+
+                            <input
+                                type="text"
+                                name="old_pin_code"
+                                maxlength="6"
+                                pattern="[0-9]{6}"
+                                >
+
+                        </div>
+
+                        <div class="input-group">
+
+                            <label>
+
+                                Plot No / Flat No
+
+                            </label>
+
+                            <input
+                                type="text"
+                                name="old_plot_number"
+                                placeholder="Plot No. 42">
+
+                        </div>
+
+                        <div class="input-group">
+
+                            <label>
+
+                                Building / Apartment Name
+
+                            </label>
+
+                            <input
+                                type="text"
+                                name="old_building_name"
+                                placeholder="Sunrise Heights">
+
+                        </div>
+
+                        <div class="input-group">
+
+                            <label>
+
+                                Colony
+
+                            </label>
+
+                            <input
+                                type="text"
+                                name="old_colony"
+                                placeholder="Green Valley">
+
+                        </div>
+                                        <div class="input-group">
+
+                            <label>
+
+                                Area
+
+                            </label>
+
+                            <input
+                                type="text"
+                                name="old_area"
+                                placeholder="Airport Road">
+
+                        </div>
+
+                        <div class="input-group">
+
+                            <label>
+
+                                Nearby Landmark
+
+                            </label>
+
+                            <input
+                                type="text"
+                                name="old_landmark"
+                                placeholder="Nearby School">
+
+                        </div>
+
+                        <div class="input-group">
+
+                            <label>
+
+                                Behind
+
+                            </label>
+
+                            <input
+                                type="text"
+                                name="old_behind"
+                                placeholder="Behind Bank">
+
+                        </div>
+
+                        <div class="input-group">
+
+                            <label>
+
+                                Google Map Link 
+
+                            </label>
+
+                            <input
+                                type="url"
+                                name="old_google_map_link"
+                                placeholder="https://maps.google.com/..."
+                                >
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+    
+
+
 
         <!-- ==========================================
                     CONTACT DETAILS

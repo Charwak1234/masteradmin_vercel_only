@@ -264,3 +264,19 @@
     }
 
 }
+.insurance-top-actions{
+
+    display:flex;
+
+    justify-content:flex-end;
+
+    margin-bottom:20px;
+
+}
+.insurance-back-row{
+
+    display:flex;
+    justify-content:flex-start;
+    margin-bottom:20px;
+
+}
