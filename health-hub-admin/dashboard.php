@@ -50,6 +50,7 @@
         <link rel="stylesheet" href="css/advice.css">
         <link rel="stylesheet" href="css/departments.css">
         <link rel="stylesheet" href="css/hospital-photos.css">
+        <link rel="stylesheet" href="css/awarded-by.css">
 
 </head>
 
@@ -258,6 +259,15 @@
                             Hospital Photos
 
                         </button>
+                        <button
+                            class="module-btn submenu-btn"
+                            data-section="awarded-by">
+
+                            <i class="fa-solid fa-award"></i>
+
+                            Awarded By
+
+                        </button>
 
                     </div>
 
@@ -368,6 +378,8 @@
 <script src="js/departments.js"></script>
 
 <script src="js/hospital-photos.js"></script>
+
+<script src="js/awarded-by.js"></script>
 
 </body>
 

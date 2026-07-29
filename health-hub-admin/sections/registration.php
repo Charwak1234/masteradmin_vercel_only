@@ -124,7 +124,7 @@
                 <input
                     type="text"
                     name="managed_by"
-                    placeholder="e.g. Apollo Hospitals Group">
+                    placeholder="e.g. India Youth Old Welfaire Society,New Delhi">
 
             </div>
 

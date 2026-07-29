@@ -142,6 +142,15 @@ else if(section==="hospital-photos"){
     }
 
 }
+else if(section === "awarded-by"){
+
+    if(typeof initializeAwardedBy === "function"){
+
+        initializeAwardedBy();
+
+    }
+
+}
 
 
 })
