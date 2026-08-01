@@ -60,6 +60,27 @@ function initializeRegistration(){
         submitRegistration
 
     );
+    /* ==========================================
+                LOAD ESTABLISHMENT DAYS
+        ========================================== */
+
+        const daySelect = document.querySelector("[name='establishment_day']");
+
+        if (daySelect) {
+
+            for (let i = 1; i <= 31; i++) {
+
+                const option = document.createElement("option");
+
+                option.value = i;
+
+                option.textContent = i;
+
+                daySelect.appendChild(option);
+
+            }
+
+        }
     initializeFirmLogoPreview()
 
 }
@@ -324,3 +345,50 @@ function removeLandlineError(){
     }
 
 }
+/* ==========================================
+    ESTABLISHMENT DATE VALIDATION
+========================================== */
+
+const registrationForm = document.getElementById("registrationForm");
+
+registrationForm.addEventListener("submit", function (e) {
+
+    const day = document.querySelector(
+        "[name='establishment_day']"
+    ).value;
+
+    const month = document.querySelector(
+        "[name='establishment_month']"
+    ).value;
+
+    const year = document.querySelector(
+        "[name='establishment_year']"
+    ).value;
+
+    if (!day && !month && !year) {
+
+        e.preventDefault();
+
+        alert(
+            "Please enter at least Day, Month or Year for the Establishment Date."
+        );
+
+        return;
+    }
+
+});
+// <!--
+// Backend Integration:
+
+// Load Pin Codes according to
+
+// State
+// ↓
+// District
+// ↓
+// Taluka
+// ↓
+// Village
+
+// Return matching pin codes.
+// -->

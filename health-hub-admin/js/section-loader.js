@@ -151,6 +151,15 @@ else if(section === "awarded-by"){
     }
 
 }
+else if(section === "emergency"){
+
+    if(typeof initializeEmergency === "function"){
+
+        initializeEmergency();
+
+    }
+
+}
 
 
 })

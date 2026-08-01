@@ -51,6 +51,7 @@
         <link rel="stylesheet" href="css/departments.css">
         <link rel="stylesheet" href="css/hospital-photos.css">
         <link rel="stylesheet" href="css/awarded-by.css">
+        <link rel="stylesheet" href="css/emergency.css">
 
 </head>
 
@@ -146,81 +147,21 @@
                     </button>
 
                     <div
-                        class="submenu "
+                        class="submenu"
                         id="basicMenu">
 
+                        <!-- 1 -->
                         <button
                             class="module-btn submenu-btn active"
                             data-section="registration">
+
                             <i class="fa-solid fa-hospital"></i>
 
                             Registration
 
                         </button>
 
-                        <button
-                            class="module-btn submenu-btn"
-                            data-section="medical-system">
-                            <i class="fa-solid fa-heart-pulse"></i>
-
-
-                            Distinct Medical System
-
-                        </button>
-
-                        <button
-                            class="module-btn submenu-btn"
-                            data-section="controlled-by">
-                            <i class="fa-solid fa-sitemap"></i>
-
-                            Controlled By
-
-                        </button>
-
-                        <button
-                            class="module-btn submenu-btn"
-                            data-section="medical-firm-type">
-                            <i class="fa-solid fa-hospital-user"></i>
-
-                            Type of Medical Firm
-
-                        </button>
-
-                        <button
-                            class="module-btn submenu-btn"
-                            data-section="facilities">
-                             <i class="fa-solid fa-building-circle-check"></i>
-
-                            Facilities
-
-                        </button>
-
-                        <button
-                            class="module-btn submenu-btn"
-                            data-section="services">
-                            <i class="fa-solid fa-hand-holding-medical"></i>
-
-                            Services
-
-                        </button>
-
-                        <button
-                            class="module-btn submenu-btn"
-                            data-section="therapies">
-                            <i class="fa-solid fa-spa"></i>
-
-                            List of Therapies
-
-                        </button>
-
-                        <button
-                            class="module-btn submenu-btn"
-                            data-section="insurance">
-                            <i class="fa-solid fa-file-medical"></i>
-
-                            Health Insurance Company
-
-                        </button>
+                        <!-- 2 -->
                         <button
                             class="module-btn submenu-btn"
                             data-section="hospital-language">
@@ -231,6 +172,73 @@
 
                         </button>
 
+                        <!-- 3 -->
+                        <button
+                            class="module-btn submenu-btn"
+                            data-section="medical-system">
+
+                            <i class="fa-solid fa-heart-pulse"></i>
+
+                            Distinct Medical System
+
+                        </button>
+
+                        <!-- 4 -->
+                        <button
+                            class="module-btn submenu-btn"
+                            data-section="controlled-by">
+
+                            <i class="fa-solid fa-sitemap"></i>
+
+                            Controlled By
+
+                        </button>
+
+                        <!-- 5 -->
+                        <button
+                            class="module-btn submenu-btn"
+                            data-section="medical-firm-type">
+
+                            <i class="fa-solid fa-hospital-user"></i>
+
+                            Type of Medical Firm
+
+                        </button>
+
+                        <!-- 6 -->
+                        <button
+                            class="module-btn submenu-btn"
+                            data-section="departments">
+
+                            <i class="fa-solid fa-building"></i>
+
+                            Departments
+
+                        </button>
+
+                        <!-- 7 -->
+                        <button
+                            class="module-btn submenu-btn"
+                            data-section="facilities">
+
+                            <i class="fa-solid fa-building-circle-check"></i>
+
+                            Features
+
+                        </button>
+
+                        <!-- 8 -->
+                        <button
+                            class="module-btn submenu-btn"
+                            data-section="services">
+
+                            <i class="fa-solid fa-hand-holding-medical"></i>
+
+                            Services
+
+                        </button>
+
+                        <!-- 9 -->
                         <button
                             class="module-btn submenu-btn"
                             data-section="instructions">
@@ -241,6 +249,7 @@
 
                         </button>
 
+                        <!-- 10 -->
                         <button
                             class="module-btn submenu-btn"
                             data-section="advice">
@@ -250,6 +259,30 @@
                             Advice
 
                         </button>
+
+                        <!-- 11 -->
+                        <button
+                            class="module-btn submenu-btn"
+                            data-section="therapies">
+
+                            <i class="fa-solid fa-spa"></i>
+
+                            List of Therapies
+
+                        </button>
+
+                        <!-- 12 -->
+                        <button
+                            class="module-btn submenu-btn"
+                            data-section="insurance">
+
+                            <i class="fa-solid fa-file-medical"></i>
+
+                            Health Insurance Company
+
+                        </button>
+
+                        <!-- 13 -->
                         <button
                             class="module-btn submenu-btn"
                             data-section="hospital-photos">
@@ -259,6 +292,8 @@
                             Hospital Photos
 
                         </button>
+
+                        <!-- 14 -->
                         <button
                             class="module-btn submenu-btn"
                             data-section="awarded-by">
@@ -266,6 +301,17 @@
                             <i class="fa-solid fa-award"></i>
 
                             Awarded By
+
+                        </button>
+
+                        <!-- 15 -->
+                        <button
+                            class="module-btn submenu-btn"
+                            data-section="emergency">
+
+                            <i class="fa-solid fa-truck-medical"></i>
+
+                            Emergency
 
                         </button>
 
@@ -297,17 +343,6 @@
 
             </button>
 
-            <!-- 11 -->
-
-            <button
-                class="module-btn"
-                data-section="departments">
-
-                <i class="fa-solid fa-building"></i>
-
-                Departments
-
-            </button>
 
             <!-- 12 -->
 
@@ -380,6 +415,8 @@
 <script src="js/hospital-photos.js"></script>
 
 <script src="js/awarded-by.js"></script>
+
+<script src="js/emergency.js"></script>
 
 </body>
 
