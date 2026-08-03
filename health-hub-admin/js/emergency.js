@@ -143,97 +143,58 @@ function saveEmergency(e){
 
     e.preventDefault();
 
-    emergencyData = {
+    const allEmergencyData = {
 
         ambulance:
-
-        document.getElementById(
-
-            "ambulance"
-
-        ).value.trim(),
+        document.getElementById("ambulance").value.trim(),
 
         hospitalEmergencyDesk:
-
-        document.getElementById(
-
-            "hospitalEmergencyDesk"
-
-        ).value.trim(),
+        document.getElementById("hospitalEmergencyDesk").value.trim(),
 
         reception:
-
-        document.getElementById(
-
-            "reception"
-
-        ).value.trim(),
+        document.getElementById("reception").value.trim(),
 
         bloodBank:
-
-        document.getElementById(
-
-            "bloodBank"
-
-        ).value.trim(),
+        document.getElementById("bloodBank").value.trim(),
 
         icu:
-
-        document.getElementById(
-
-            "icu"
-
-        ).value.trim(),
+        document.getElementById("icu").value.trim(),
 
         pharmacy:
-
-        document.getElementById(
-
-            "pharmacy"
-
-        ).value.trim(),
+        document.getElementById("pharmacy").value.trim(),
 
         police:
-
-        document.getElementById(
-
-            "police"
-
-        ).value.trim(),
+        document.getElementById("police").value.trim(),
 
         fireBrigade:
-
-        document.getElementById(
-
-            "fireBrigade"
-
-        ).value.trim(),
+        document.getElementById("fireBrigade").value.trim(),
 
         womenHelpline:
-
-        document.getElementById(
-
-            "womenHelpline"
-
-        ).value.trim(),
+        document.getElementById("womenHelpline").value.trim(),
 
         childHelpline:
-
-        document.getElementById(
-
-            "childHelpline"
-
-        ).value.trim(),
+        document.getElementById("childHelpline").value.trim(),
 
         disasterManagement:
-
-        document.getElementById(
-
-            "disasterManagement"
-
-        ).value.trim()
+        document.getElementById("disasterManagement").value.trim()
 
     };
+
+    /* ==========================================
+        Remove Empty Fields
+    ========================================== */
+
+    emergencyData = {};
+
+    Object.keys(allEmergencyData).forEach(function(key){
+
+        if(allEmergencyData[key] !== ""){
+
+            emergencyData[key] = allEmergencyData[key];
+
+        }
+
+    });
 
     localStorage.setItem(
 
@@ -242,11 +203,33 @@ function saveEmergency(e){
         JSON.stringify(emergencyData)
 
     );
-        showSuccessModal([
 
-            "Emergency contacts saved successfully."
+    /*
+    ==========================================================
 
-        ]);
+    BACKEND
+
+    Send ONLY emergencyData.
+
+    Example Payload
+
+    {
+        ambulance:"108",
+        police:"100"
+    }
+
+    Empty fields should NOT be sent.
+
+    ==========================================================
+    */
+
+    console.log("Emergency Payload :", emergencyData);
+
+    showSuccessModal([
+
+        "Emergency contacts saved successfully."
+
+    ]);
 
 }
 
