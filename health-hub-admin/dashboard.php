@@ -62,20 +62,51 @@
     <!-- ===========================================
                     BACK BUTTON
     ============================================ -->
+<!-- ===========================================
+                TOP BAR
+============================================ -->
 
-    <div class="top-bar">
+<div class="top-bar">
 
-        <a
-            href="../index.php"
-            class="back-btn">
+    <!-- BACK BUTTON -->
 
-            <i class="fa-solid fa-arrow-left"></i>
+    <a
+        href="../index.php"
+        class="back-btn">
 
-            Back to Admin Portal
+        <i class="fa-solid fa-arrow-left"></i>
 
-        </a>
+        Back to Admin Portal
 
-    </div>
+    </a>
+
+
+    <!-- LOGOUT BUTTON -->
+
+    <!--
+        BACKEND INTEGRATION:
+        This button is currently UI-only.
+
+        Backend developer should connect this button
+        to the actual logout endpoint.
+
+        Logout should invalidate the authenticated
+        session/token and redirect the user appropriately.
+    -->
+
+    <button
+        type="button"
+        class="logout-btn"
+        id="logoutBtn">
+
+        <i class="fa-solid fa-right-from-bracket"></i>
+
+        Logout
+
+    </button>
+
+</div>
+    
 
     <!-- ===========================================
                     HERO

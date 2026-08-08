@@ -36,6 +36,8 @@
 
     <link rel="stylesheet" href="assets/css/responsive.css">
 
+    <link rel="stylesheet" href="assets/css/module-login.css">
+
 </head>
 
 <body>
@@ -475,13 +477,168 @@ Coming Soon
 
     </footer>
 
+<!-- ==========================================================
+                MODULE LOGIN MODAL
+========================================================== -->
 
+<div
+    class="module-login-overlay"
+    id="moduleLoginModal">
+
+    <div class="module-login-box">
+
+        <!-- CLOSE BUTTON -->
+
+        <button
+            type="button"
+            class="module-login-close"
+            onclick="closeModuleLogin()">
+
+            &times;
+
+        </button>
+
+
+        <!-- ICON -->
+
+        <div class="module-login-icon">
+
+            <i class="fa-solid fa-user-shield"></i>
+
+        </div>
+
+
+        <!-- TITLE -->
+
+        <h2 id="moduleLoginTitle">
+
+            Admin Login
+
+        </h2>
+
+
+        <p id="moduleLoginSubtitle">
+
+            Enter your credentials to continue.
+
+        </p>
+
+
+        <!-- USERNAME -->
+
+        <div class="login-field">
+
+            <label for="moduleUsername">
+
+                Username
+
+            </label>
+
+            <div class="login-input-wrapper">
+
+                <i class="fa-solid fa-user"></i>
+
+                <input
+                    type="text"
+                    id="moduleUsername"
+                    placeholder="Enter username"
+                    autocomplete="username">
+
+            </div>
+
+        </div>
+
+
+        <!-- PASSWORD -->
+
+        <div class="login-field">
+
+            <label for="modulePassword">
+
+                Password
+
+            </label>
+
+            <div class="login-input-wrapper">
+
+                <i class="fa-solid fa-lock"></i>
+
+                <input
+                    type="password"
+                    id="modulePassword"
+                    placeholder="Enter password"
+                    autocomplete="current-password">
+
+                <button
+                    type="button"
+                    class="password-toggle"
+                    onclick="toggleModulePassword()">
+
+                    <i
+                        class="fa-solid fa-eye"
+                        id="passwordEyeIcon">
+                    </i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- ERROR -->
+
+        <div
+            class="module-login-error"
+            id="moduleLoginError">
+
+            <i class="fa-solid fa-circle-exclamation"></i>
+
+            <span>
+                Invalid username or password.
+            </span>
+
+        </div>
+
+
+        <!-- LOGIN BUTTON -->
+
+        <button
+            type="button"
+            class="module-login-btn"
+            id="moduleLoginButton"
+            onclick="submitModuleLogin()">
+
+            <span>Login</span>
+
+            <i class="fa-solid fa-arrow-right"></i>
+
+        </button>
+
+
+        <!-- DEMO NOTE -->
+
+        <div class="login-demo-note">
+
+            <i class="fa-solid fa-circle-info"></i>
+
+            <span>
+                Demo login: admin / 1234
+            </span>
+
+        </div>
+
+    </div>
+
+</div>
 
     <!-- JS -->
 
 <script src="assets/js/healthHubAdmin.js"></script>
 
 <script src="assets/js/jobSeekerAdmin.js"></script>
+
+<script src="assets/js/moduleLogin.js"></script>
 
 <script src="assets/js/app.js"></script>
 
