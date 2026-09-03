@@ -52,6 +52,8 @@
         <link rel="stylesheet" href="css/hospital-photos.css">
         <link rel="stylesheet" href="css/awarded-by.css">
         <link rel="stylesheet" href="css/emergency.css">
+        <link rel="stylesheet" href="css/add-doctor.css">
+        <link rel="stylesheet" href="css/management-body.css">
 
 </head>
 
@@ -346,6 +348,17 @@
 
                         </button>
 
+                        <!-- 16 -->
+                        <button
+                            class="module-btn submenu-btn"
+                            data-section="management-body">
+
+                            <i class="fa-solid fa-people-group"></i>
+
+                            Management Body
+
+                        </button>
+
                     </div>
 
                 </div>
@@ -448,6 +461,10 @@
 <script src="js/awarded-by.js"></script>
 
 <script src="js/emergency.js"></script>
+
+<script src="js/add-doctor.js"></script>
+
+<script src="js/management-body.js"></script>
 
 </body>
 

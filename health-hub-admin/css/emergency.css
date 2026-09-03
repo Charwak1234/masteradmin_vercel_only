@@ -74,6 +74,8 @@
 
     transition:.25s;
 
+    box-sizing: border-box;
+
 }
 
 .emergency-row input:focus{
@@ -231,6 +233,896 @@
     .emergency-popup{
 
         padding:25px;
+
+    }
+
+}
+/* ==========================================================
+                    POLICE STATION SECTION
+========================================================== */
+
+/*
+    IMPORTANT:
+    The section itself must never increase
+    the width of the content area.
+*/
+
+.police-section{
+
+    width:100%;
+
+    max-width:100%;
+
+    min-width:0;
+
+    box-sizing:border-box;
+
+}
+
+
+/* ==========================================================
+                    SEARCH ROW
+========================================================== */
+
+.police-section .police-search-row{
+
+    display:flex;
+
+    align-items:flex-end;
+
+    gap:16px;
+
+    margin-top:20px;
+
+    margin-bottom:20px;
+
+    width:100%;
+
+    max-width:100%;
+
+    min-width:0;
+
+    box-sizing:border-box;
+
+}
+
+
+/* ==========================================================
+                    POLICE FIELD
+========================================================== */
+
+.police-section .police-field{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:7px;
+
+    width:320px;
+
+    max-width:100%;
+
+    min-width:0;
+
+}
+
+
+.police-section .police-field label{
+
+    font-size:14px;
+
+    font-weight:600;
+
+}
+
+
+.police-section .police-field select{
+
+    width:100%;
+
+    height:42px;
+
+    padding:0 12px;
+
+    border:1px solid #d8dde5;
+
+    border-radius:6px;
+
+    background:#fff;
+
+    font-size:14px;
+
+    outline:none;
+
+    box-sizing:border-box;
+
+}
+
+
+.police-section .police-field select:focus{
+
+    border-color:#2563eb;
+
+}
+
+
+/* ==========================================================
+                POLICE TABLE WRAPPER
+========================================================== */
+
+.police-section .police-table-wrapper{
+
+    width:100%;
+
+    max-width:100%;
+
+    min-width:0;
+
+    height:360px;
+
+    overflow-x:auto;
+
+    overflow-y:auto;
+
+    box-sizing:border-box;
+
+    border:1px solid #dfe3e8;
+
+    border-radius:8px;
+
+    background:#ffffff;
+
+}
+
+
+/* ==========================================================
+                    POLICE TABLE
+========================================================== */
+
+.police-section .police-table{
+
+    width:1400px;
+
+    min-width:1400px;
+
+    max-width:none;
+
+    border-collapse:collapse;
+
+    table-layout:fixed;
+
+    margin:0;
+
+}
+
+
+/* ==========================================================
+                    TABLE CELLS
+========================================================== */
+
+.police-section .police-table th,
+.police-section .police-table td{
+
+    padding:11px 14px;
+
+    border-right:1px solid #e3e7eb;
+
+    border-bottom:1px solid #e3e7eb;
+
+    text-align:left;
+
+    font-size:13px;
+
+    white-space:nowrap;
+
+    box-sizing:border-box;
+
+}
+
+
+/* ==========================================================
+                    TABLE HEADER
+========================================================== */
+
+.police-section .police-table th{
+
+    position:sticky;
+
+    top:0;
+
+    z-index:2;
+
+    background:#1463db;
+
+    font-weight:600;
+
+}
+
+
+/* ==========================================================
+                    TABLE ROW
+========================================================== */
+
+.police-section .police-table tbody tr{
+
+    cursor:pointer;
+
+    transition:background-color .15s ease;
+
+}
+
+
+.police-section .police-table tbody tr:hover{
+
+    background:#f7f9fc;
+
+}
+
+
+/* ==========================================================
+                    SELECTED ROW
+========================================================== */
+
+.police-section .police-table tbody tr.selected,
+.police-section .police-table tbody tr.selected td{
+
+    background:#dbeafe;
+
+}
+
+
+/* ==========================================================
+                    EMPTY ROW
+========================================================== */
+
+.police-section .police-empty-row{
+
+    cursor:default !important;
+
+}
+
+
+.police-section .police-empty-row td{
+
+    text-align:center;
+
+    color:#777;
+
+    padding:30px;
+
+}
+
+
+/* ==========================================================
+                    SELECTION COUNT
+========================================================== */
+
+.police-section .police-selection-info{
+
+    margin-top:12px;
+
+    font-size:13px;
+
+    color:#555;
+
+}
+
+
+/* ==========================================================
+                    SEPARATOR
+========================================================== */
+
+.section-separator{
+
+    width:100%;
+
+    max-width:100%;
+
+    height:1px;
+
+    background:#e1e5ea;
+
+    margin:24px 0;
+
+    box-sizing:border-box;
+
+}
+
+
+/* ==========================================================
+                    MOBILE
+========================================================== */
+
+@media(max-width:768px){
+
+    .police-section .police-search-row{
+
+        flex-direction:column;
+
+        align-items:stretch;
+
+    }
+
+
+    .police-section .police-field{
+
+        width:100%;
+
+    }
+
+
+    .police-section .police-search-row .primary-btn{
+
+        width:fit-content;
+
+    }
+
+}
+/* ==========================================================
+        POLICE STATION TABLE - LONG TEXT FIX
+========================================================== */
+
+#policeTableBody td {
+    white-space: normal !important;
+    word-break: break-word;
+    overflow-wrap: anywhere;
+    vertical-align: top;
+}
+
+#policeTableBody td:nth-child(7) {
+    min-width: 250px;
+    max-width: 350px;
+}
+
+#policeTableBody td:nth-child(9) {
+    white-space: nowrap !important;
+}
+/* ==========================================================
+                FIRE BRIGADE SECTION
+========================================================== */
+
+.fire-brigade-section{
+
+    width:100%;
+    max-width:100%;
+    min-width:0;
+    box-sizing:border-box;
+
+}
+
+
+/* ==========================================================
+                    SEARCH ROW
+========================================================== */
+
+.fire-brigade-section .fire-brigade-search-row{
+
+    display:flex;
+
+    align-items:flex-end;
+
+    gap:16px;
+
+    margin-top:20px;
+
+    margin-bottom:20px;
+
+    width:100%;
+
+    max-width:100%;
+
+    min-width:0;
+
+    box-sizing:border-box;
+
+    flex-wrap:wrap;
+
+}
+
+
+/* ==========================================================
+                    FIRE BRIGADE FIELD
+========================================================== */
+
+.fire-brigade-section .fire-brigade-field{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:7px;
+
+    width:220px;
+
+    max-width:100%;
+
+    min-width:0;
+
+}
+
+
+.fire-brigade-section .fire-brigade-field label{
+
+    font-size:14px;
+
+    font-weight:600;
+
+    color:#333;
+
+}
+
+
+.fire-brigade-section .fire-brigade-field select{
+
+    width:100%;
+
+    height:42px;
+
+    padding:0 12px;
+
+    border:1px solid #d8dde5;
+
+    border-radius:6px;
+
+    background:#fff;
+
+    font-size:14px;
+
+    outline:none;
+
+    box-sizing:border-box;
+
+    cursor:pointer;
+
+}
+
+
+.fire-brigade-section .fire-brigade-field select:focus{
+
+    border-color:#2563eb;
+
+    box-shadow:0 0 0 3px rgba(37,99,235,.10);
+
+}
+
+
+/* ==========================================================
+                    SEARCH BUTTON
+========================================================== */
+
+.fire-brigade-section
+.fire-brigade-search-row
+.primary-btn{
+
+    height:42px;
+
+    white-space:nowrap;
+
+    flex-shrink:0;
+
+}
+
+
+/* ==========================================================
+                FIRE BRIGADE TABLE WRAPPER
+========================================================== */
+
+.fire-brigade-section .fire-brigade-table-wrapper{
+
+    width:100%;
+
+    max-width:100%;
+
+    min-width:0;
+
+    height:360px;
+
+    overflow-x:auto;
+
+    overflow-y:auto;
+
+    box-sizing:border-box;
+
+    border:1px solid #dfe3e8;
+
+    border-radius:8px;
+
+    background:#ffffff;
+
+    margin-top:5px;
+
+}
+
+
+/* ==========================================================
+                    FIRE BRIGADE TABLE
+========================================================== */
+
+.fire-brigade-section .fire-brigade-table{
+
+    width:1400px;
+
+    min-width:1400px;
+
+    max-width:none;
+
+    border-collapse:collapse;
+
+    table-layout:fixed;
+
+    margin:0;
+
+}
+
+
+/* ==========================================================
+                    TABLE CELLS
+========================================================== */
+
+.fire-brigade-section .fire-brigade-table th,
+.fire-brigade-section .fire-brigade-table td{
+
+    padding:11px 14px;
+
+    border-right:1px solid #e3e7eb;
+
+    border-bottom:1px solid #e3e7eb;
+
+    text-align:left;
+
+    font-size:13px;
+
+    box-sizing:border-box;
+
+    vertical-align:top;
+
+}
+
+
+/* ==========================================================
+                    TABLE HEADER
+========================================================== */
+
+.fire-brigade-section .fire-brigade-table th{
+
+    position:sticky;
+
+    top:0;
+
+    z-index:2;
+
+    background:#1463db;
+
+    color:#ffffff;
+
+    font-weight:600;
+
+    white-space:nowrap;
+
+}
+
+
+/* ==========================================================
+                    TABLE BODY
+========================================================== */
+
+.fire-brigade-section .fire-brigade-table td{
+
+    background:#ffffff;
+
+    white-space:normal;
+
+    word-break:break-word;
+
+    overflow-wrap:anywhere;
+
+}
+
+
+/* ==========================================================
+                    ROW
+========================================================== */
+
+.fire-brigade-section .fire-brigade-table tbody tr{
+
+    cursor:pointer;
+
+    transition:background-color .15s ease;
+
+}
+
+
+.fire-brigade-section .fire-brigade-table tbody tr:hover{
+
+    background:#f7f9fc;
+
+}
+
+
+.fire-brigade-section .fire-brigade-table tbody tr:hover td{
+
+    background:#f7f9fc;
+
+}
+
+
+/* ==========================================================
+                    SELECTED ROW
+========================================================== */
+
+.fire-brigade-section
+.fire-brigade-table
+tbody tr.selected,
+.fire-brigade-section
+.fire-brigade-table
+tbody tr.selected td{
+
+    background:#dbeafe;
+
+}
+
+
+/* ==========================================================
+                    EMPTY ROW
+========================================================== */
+
+.fire-brigade-section .fire-brigade-empty-row{
+
+    cursor:default !important;
+
+}
+
+
+.fire-brigade-section .fire-brigade-empty-row td{
+
+    text-align:center;
+
+    color:#777;
+
+    padding:30px;
+
+}
+
+
+/* ==========================================================
+                    LONG TEXT
+========================================================== */
+
+/* Address */
+
+#fireBrigadeTableBody td:nth-child(7){
+
+    min-width:250px;
+
+    max-width:350px;
+
+}
+
+
+/* Map link */
+
+#fireBrigadeTableBody td:nth-child(9){
+
+    white-space:nowrap;
+
+}
+
+
+/* ==========================================================
+                    MAP LINK
+========================================================== */
+
+.fire-brigade-section .fire-brigade-map-link{
+
+    color:#007bff;
+
+    text-decoration:none;
+
+    white-space:nowrap;
+
+}
+
+
+.fire-brigade-section .fire-brigade-map-link:hover{
+
+    text-decoration:underline;
+
+}
+
+
+/* ==========================================================
+                    SELECTED COUNT
+========================================================== */
+
+.fire-brigade-section .fire-brigade-selection-info{
+
+    margin-top:12px;
+
+    font-size:13px;
+
+    color:#555;
+
+}
+
+
+/* ==========================================================
+                    HIDDEN VILLAGE
+========================================================== */
+
+/*
+    Village dropdown is intentionally present
+    for future backend integration.
+
+    It is hidden for now.
+*/
+
+#fireBrigadeVillageField{
+
+    display:none;
+
+}
+
+
+/* ==========================================================
+                    MOBILE
+========================================================== */
+
+@media(max-width:768px){
+
+    .fire-brigade-section
+    .fire-brigade-search-row{
+
+        flex-direction:column;
+
+        align-items:stretch;
+
+    }
+
+
+    .fire-brigade-section
+    .fire-brigade-field{
+
+        width:100%;
+
+    }
+
+
+    .fire-brigade-section
+    .fire-brigade-search-row
+    .primary-btn{
+
+        width:fit-content;
+
+    }
+
+
+    .fire-brigade-section
+    .fire-brigade-table-wrapper{
+
+        height:320px;
+
+    }
+
+}
+/* ==========================================================
+                VALIDATION WARNING POPUP
+========================================================== */
+
+.validation-popup-overlay{
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.55);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:10000;
+
+}
+
+
+.validation-popup{
+
+    width:450px;
+
+    max-width:92%;
+
+    background:#ffffff;
+
+    border-radius:18px;
+
+    padding:32px;
+
+    text-align:center;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.18);
+
+    animation:validationPopupShow .25s ease;
+
+}
+
+
+.validation-popup-icon{
+
+    width:70px;
+
+    height:70px;
+
+    margin:0 auto 18px;
+
+    border-radius:50%;
+
+    background:#fff3cd;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+}
+
+
+.validation-popup-icon i{
+
+    font-size:30px;
+
+    color:#f59e0b;
+
+}
+
+
+.validation-popup h3{
+
+    margin:0 0 12px;
+
+    font-size:22px;
+
+    color:#111827;
+
+}
+
+
+.validation-popup p{
+
+    margin:0 0 25px;
+
+    color:#6b7280;
+
+    line-height:1.6;
+
+}
+
+
+.validation-popup .primary-btn{
+
+    min-width:100px;
+
+}
+
+
+@keyframes validationPopupShow{
+
+    from{
+
+        opacity:0;
+
+        transform:scale(.92);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:scale(1);
 
     }
 

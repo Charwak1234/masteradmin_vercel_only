@@ -151,7 +151,28 @@ else if(section === "awarded-by"){
     }
 
 }
+else if(section === "add-doctor"){
+
+    if(typeof initializeAddDoctor === "function"){
+
+        initializeAddDoctor();
+
+    }
+
+}
 else if(section === "emergency"){
+
+    if(typeof initializePoliceStations === "function"){
+
+        initializePoliceStations();
+
+    }
+
+    if(typeof initializeFireBrigade === "function"){
+
+        initializeFireBrigade();
+
+    }
 
     if(typeof initializeEmergency === "function"){
 
@@ -160,6 +181,17 @@ else if(section === "emergency"){
     }
 
 }
+else if(section === "management-body"){
+
+    if(typeof initializeManagementBody === "function"){
+
+        initializeManagementBody();
+
+    }
+
+}
+
+
 
 
 })
