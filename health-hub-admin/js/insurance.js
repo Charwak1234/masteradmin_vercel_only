@@ -38,6 +38,35 @@ backend returns.
 ==============================================================
 */
 
+/*
+
+BACKEND API
+
+GET
+
+/api/insurance-companies
+
+Response
+
+[
+    {
+        id:1,
+        name:"Star Health Insurance",
+        website:"https://www.starhealth.in"
+    },
+    {
+        id:2,
+        name:"Niva Bupa",
+        website:"https://www.nivabupa.com"
+    }
+]
+
+The website field will be used by the
+"Visit Website" button in the Insurance
+Directory page.
+
+*/
+
 let insuranceCompanies = [
 
     {

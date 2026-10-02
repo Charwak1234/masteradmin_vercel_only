@@ -81,7 +81,22 @@ healthHub: {
     destination:
         "health-hub-admin/dashboard.php"
 
-}
+},
+    hospitalManagement: {
+
+        title: "Hospital Management Admin",
+
+        subtitle:
+            "Login to access the Hospital Management Administration Portal.",
+
+        username: "admin",
+
+        password: "1234",
+
+        destination:
+            "hospital-management/dashboard.php"
+
+    }
 
 };
 

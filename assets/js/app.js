@@ -95,15 +95,21 @@ const container =
                 MODULES
 ========================================================== */
 
+// const modules = [
+
+//     healthHubAdmin,
+
+//     jobSeekerAdmin
+
+// ];
+
 const modules = [
 
     healthHubAdmin,
 
-    jobSeekerAdmin
+    hospitalManagementAdmin
 
 ];
-
-
 /* ==========================================================
                 CREATE MODULE CARDS
 ========================================================== */

@@ -105,6 +105,21 @@
 
                     </div>
 
+                    <div class="input-group"> 
+
+                        <label>
+                            Short description of registered Medical Firm (If Any)
+                        </label>
+
+                        <input
+                            type="text"
+                            name="firm_description"
+                            placeholder="Short description of registered Medical Firm (If Any)">
+                        
+                    </div>
+
+
+
                     <div class="input-group">
 
                         <label>
@@ -625,6 +640,28 @@
                             type="text"
                             name="behind"
                             placeholder="Behind Bank">
+
+                    </div>
+
+                    <!-- HOSPITAL CODE -->
+
+                    <div class="input-group">
+
+                        <label>
+                            Hospital Code
+                        </label>
+
+                        <input
+                            type="text"
+                            id="hospitalCode"
+                            name="hospital_code"
+                            placeholder="Auto Generated"
+                            readonly
+                            autocomplete="off">
+
+                        <small class="field-help">
+                            Automatically generated based on the selected address.
+                        </small>
 
                     </div>
 

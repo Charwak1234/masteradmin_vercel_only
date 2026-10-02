@@ -41,9 +41,7 @@ async function loadLoggedInUser(){
 function initializeRegistration(){
 
     const form = document.getElementById(
-
         "registrationForm"
-
     );
 
     if(!form){
@@ -51,37 +49,47 @@ function initializeRegistration(){
         return;
 
     }
+
+
     initializeLandlineValidation();
 
+
+    initializeHospitalCode();
+
+
     form.addEventListener(
-
         "submit",
-
         submitRegistration
-
     );
+
+
     /* ==========================================
                 LOAD ESTABLISHMENT DAYS
-        ========================================== */
+    ========================================== */
 
-        const daySelect = document.querySelector("[name='establishment_day']");
+    const daySelect = document.querySelector(
+        "[name='establishment_day']"
+    );
 
-        if (daySelect) {
+    if(daySelect){
 
-            for (let i = 1; i <= 31; i++) {
+        for(let i = 1; i <= 31; i++){
 
-                const option = document.createElement("option");
+            const option =
+                document.createElement("option");
 
-                option.value = i;
+            option.value = i;
 
-                option.textContent = i;
+            option.textContent = i;
 
-                daySelect.appendChild(option);
-
-            }
+            daySelect.appendChild(option);
 
         }
-    initializeFirmLogoPreview()
+
+    }
+
+
+    initializeFirmLogoPreview();
 
 }
 /* ==========================================================
@@ -349,34 +357,47 @@ function removeLandlineError(){
     ESTABLISHMENT DATE VALIDATION
 ========================================== */
 
-const registrationForm = document.getElementById("registrationForm");
+const registrationForm =
+    document.getElementById("registrationForm");
 
-registrationForm.addEventListener("submit", function (e) {
+if(registrationForm){
 
-    const day = document.querySelector(
-        "[name='establishment_day']"
-    ).value;
+    registrationForm.addEventListener(
+        "submit",
+        function(e){
 
-    const month = document.querySelector(
-        "[name='establishment_month']"
-    ).value;
+            const day =
+                document.querySelector(
+                    "[name='establishment_day']"
+                ).value;
 
-    const year = document.querySelector(
-        "[name='establishment_year']"
-    ).value;
+            const month =
+                document.querySelector(
+                    "[name='establishment_month']"
+                ).value;
 
-    if (!day && !month && !year) {
+            const year =
+                document.querySelector(
+                    "[name='establishment_year']"
+                ).value;
 
-        e.preventDefault();
 
-        alert(
-            "Please enter at least Day, Month or Year for the Establishment Date."
-        );
+            if(!day && !month && !year){
 
-        return;
-    }
+                e.preventDefault();
 
-});
+                alert(
+                    "Please enter at least Day, Month or Year for the Establishment Date."
+                );
+
+                return;
+
+            }
+
+        }
+    );
+
+}
 // <!--
 // Backend Integration:
 
@@ -392,3 +413,173 @@ registrationForm.addEventListener("submit", function (e) {
 
 // Return matching pin codes.
 // -->
+/* ==========================================================
+            HOSPITAL CODE
+========================================================== */
+
+function initializeHospitalCode(){
+
+    const stateInput = document.querySelector(
+        '[name="state"]'
+    );
+
+    const districtInput = document.querySelector(
+        '[name="district"]'
+    );
+
+    const talukaInput = document.querySelector(
+        '[name="taluka"]'
+    );
+
+    const villageInput = document.querySelector(
+        '[name="village"]'
+    );
+
+    const pinCodeInput = document.querySelector(
+        '[name="pin_code"]'
+    );
+
+    const hospitalCodeInput = document.getElementById(
+        "hospitalCode"
+    );
+
+    if(
+        !stateInput ||
+        !districtInput ||
+        !talukaInput ||
+        !villageInput ||
+        !pinCodeInput ||
+        !hospitalCodeInput
+    ){
+
+        return;
+
+    }
+
+
+    async function loadHospitalCode(){
+
+        const state = stateInput.value;
+        const district = districtInput.value;
+        const taluka = talukaInput.value;
+        const village = villageInput.value;
+        const pinCode = pinCodeInput.value;
+
+
+        // Clear code until complete address is selected
+
+        hospitalCodeInput.value = "";
+
+
+        if(
+            !state ||
+            !district ||
+            !taluka ||
+            !village ||
+            !pinCode
+        ){
+
+            return;
+
+        }
+
+
+        hospitalCodeInput.value = "Loading...";
+
+
+        try{
+
+            const response = await fetch(
+                "/api/hospital-code",
+                {
+                    method: "POST",
+
+                    headers: {
+                        "Content-Type": "application/json"
+                    },
+
+                    body: JSON.stringify({
+
+                        state: state,
+
+                        district: district,
+
+                        taluka: taluka,
+
+                        village: village,
+
+                        pin_code: pinCode
+
+                    })
+
+                }
+            );
+
+
+            const result = await response.json();
+
+
+            if(result.success){
+
+                hospitalCodeInput.value =
+                    result.hospital_code;
+
+            }
+
+            else{
+
+                hospitalCodeInput.value = "";
+
+                console.error(
+                    result.message ||
+                    "Hospital Code could not be generated."
+                );
+
+            }
+
+        }
+
+        catch(error){
+
+            hospitalCodeInput.value = "";
+
+            console.error(
+                "Hospital Code Error:",
+                error
+            );
+
+        }
+
+    }
+
+
+    /*
+        Address changes
+    */
+
+    stateInput.addEventListener(
+        "change",
+        loadHospitalCode
+    );
+
+    districtInput.addEventListener(
+        "change",
+        loadHospitalCode
+    );
+
+    talukaInput.addEventListener(
+        "change",
+        loadHospitalCode
+    );
+
+    villageInput.addEventListener(
+        "change",
+        loadHospitalCode
+    );
+
+    pinCodeInput.addEventListener(
+        "change",
+        loadHospitalCode
+    );
+
+}

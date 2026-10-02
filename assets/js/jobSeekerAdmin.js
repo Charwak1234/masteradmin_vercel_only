@@ -1,23 +1,23 @@
+const hospitalManagementAdmin = {
 
-const jobSeekerAdmin = {
+    id: "hospitalManagement",
 
-    title: "Job Seeker Admin",
+    title: "Hospital Management Admin",
 
-    subtitle: "Employment Management",
+    subtitle: "Hospital Management",
 
     description:
-        "Manage recruiters, companies, job seekers and employment services from one centralized dashboard.",
+        " Hospital administrators  from one centralized dashboard.",
 
-    image: "assets/images/job-admin.png",
+    image: "assets/images/hospital-management.png",
 
     button: "Open Dashboard",
 
-    url: "job-seeker-admin/dashboard.php",
+    url: "hospital-management/dashboard.php",
 
     features: [
 
-        "Jobs",
-
+        "Hospitals"
 
     ]
 
